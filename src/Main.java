@@ -16,7 +16,7 @@ public class Main {
         try {
             System.out.println("Деление: " + calc.divide(a, b));
         } catch (ArithmeticException e) {
-            System.out.println("Ошибка: " + e.getMessage());
+            System.out.println("ошибка: " + e.getMessage());
         }
     }
 }
